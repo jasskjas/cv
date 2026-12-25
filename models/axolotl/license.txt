@@ -1,0 +1,11 @@
+Model Information:
+* title:	Low Poly Axolotl
+* source:	https://sketchfab.com/3d-models/low-poly-axolotl-b3ff95abda9f4fd992c9191972383ed9
+* author:	kusa192 (https://sketchfab.com/kusa192)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Low Poly Axolotl" (https://sketchfab.com/3d-models/low-poly-axolotl-b3ff95abda9f4fd992c9191972383ed9) by kusa192 (https://sketchfab.com/kusa192) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
